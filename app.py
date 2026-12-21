@@ -13,7 +13,7 @@ st.title("⛅ Mi estación meteorológica")
 st.write("Datos actuales de nuestra estación.")
 
 # Dirección de tu servidor de Render
-URL_API = "https://CAMBIA-ESTO.onrender.com/api/estado"
+URL_API = "https://servidor-meteo-1bach-juanandres.onrender.com/api/estado"
 
 
 # Función para obtener los datos del servidor
