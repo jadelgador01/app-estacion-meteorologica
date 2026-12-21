@@ -22,10 +22,10 @@ URL_API = "https://servidor-meteo-1bach-juanandres.onrender.com/api/estado"
 INTERVALO_ACTUALIZACION = 30_000  # 30 segundos
 
 
+
 # ==========================================
 # DISEÑO VISUAL
 # ==========================================
-
 
 # ==========================================
 # DISEÑO VISUAL
@@ -114,9 +114,34 @@ st.markdown("""
         font-weight: bold;
     }
 
-    /* Avisos */
-    div[data-testid="stAlert"] {
-        border-radius: 12px;
+    /* BARRAS DE AVISOS */
+
+    /* Verde: éxito */
+    div[data-testid="stAlert"]:has([data-testid="stAlertContentSuccess"]) {
+        background-color: #167447 !important;
+    }
+
+    /* Naranja: advertencia */
+    div[data-testid="stAlert"]:has([data-testid="stAlertContentWarning"]) {
+        background-color: #A85D00 !important;
+    }
+
+    /* Rojo: error */
+    div[data-testid="stAlert"]:has([data-testid="stAlertContentError"]) {
+        background-color: #B52B35 !important;
+    }
+
+    /* Azul: información */
+    div[data-testid="stAlert"]:has([data-testid="stAlertContentInfo"]) {
+        background-color: #17649B !important;
+    }
+
+    /* Texto blanco en las barras */
+    div[data-testid="stAlert"] p,
+    div[data-testid="stAlert"] span,
+    div[data-testid="stAlert"] div {
+        color: #FFFFFF !important;
+        font-weight: 700 !important;
     }
 
     /* Expansores */
@@ -135,6 +160,7 @@ st.markdown("""
     [data-testid="stCaptionContainer"] p {
         color: #344D68 !important;
     }
+
 </style>
 """, unsafe_allow_html=True)
 
