@@ -26,55 +26,127 @@ INTERVALO_ACTUALIZACION = 30_000  # 30 segundos
 # DISEÑO VISUAL
 # ==========================================
 
-st.markdown("""
 <style>
+    /* FONDO GENERAL */
     .stApp {
-        background-color: #F1F6FC;
+        background-color: #EAF1F8;
+        color: #172B45;
     }
 
-    h1, h2, h3 {
-        color: #17365D;
+    /* TEXTO GENERAL */
+    .stApp p,
+    .stApp li,
+    .stApp label,
+    .stApp span,
+    .stApp div {
+        color: #172B45;
     }
 
+    /* TÍTULOS */
+    h1, h2, h3, h4 {
+        color: #123456 !important;
+        font-weight: 800 !important;
+    }
+
+    /* TEXTO NORMAL */
+    .stMarkdown p,
+    .stCaption,
+    [data-testid="stCaptionContainer"] p {
+        color: #263E59 !important;
+    }
+
+    /* TARJETAS DE MEDICIONES */
     div[data-testid="stMetric"] {
-        background-color: white;
-        padding: 18px;
+        background-color: #FFFFFF;
+        padding: 20px;
         border-radius: 14px;
-        border: 1px solid #DCE6F1;
-        box-shadow: 0 2px 6px rgba(0,0,0,0.04);
+        border: 2px solid #C5D8EB;
+        box-shadow: 0 3px 8px rgba(0,0,0,0.08);
     }
 
+    /* NOMBRES DE LAS MEDICIONES */
     div[data-testid="stMetricLabel"] {
-        color: #41617F;
+        color: #24496D !important;
+        font-weight: 700 !important;
     }
 
+    /* VALORES NUMÉRICOS */
+    div[data-testid="stMetricValue"] {
+        color: #102E50 !important;
+        font-weight: 800 !important;
+    }
+
+    /* FONDO DE LAS GRÁFICAS Y CONTENEDORES */
+    div[data-testid="stVerticalBlockBorderWrapper"] {
+        border-color: #C5D8EB;
+    }
+
+    /* CABECERA */
     .cabecera {
-        background: linear-gradient(120deg, #123456, #2878B5);
-        padding: 25px;
+        background: linear-gradient(120deg, #102B46, #2878B5);
+        padding: 28px;
         border-radius: 16px;
-        color: white;
+        color: #FFFFFF !important;
         margin-bottom: 20px;
     }
 
     .cabecera h1 {
-        color: white;
-        margin-bottom: 5px;
+        color: #FFFFFF !important;
+        font-weight: 800 !important;
     }
 
     .cabecera p {
-        color: #DCEEFF;
-        margin-bottom: 0;
+        color: #FFFFFF !important;
+        font-size: 17px;
     }
 
+    /* TARJETAS PERSONALIZADAS */
     .tarjeta {
-        background-color: white;
+        background-color: #FFFFFF;
         padding: 18px;
         border-radius: 14px;
-        border: 1px solid #DCE6F1;
+        border: 2px solid #C5D8EB;
+    }
+
+    /* TABLAS */
+    [data-testid="stDataFrame"] {
+        background-color: #FFFFFF;
+        border-radius: 10px;
+    }
+
+    /* BOTONES */
+    .stButton button,
+    .stDownloadButton button {
+        background-color: #175B91;
+        color: #FFFFFF !important;
+        border-radius: 10px;
+        border: none;
+        font-weight: 700;
+    }
+
+    .stButton button:hover,
+    .stDownloadButton button:hover {
+        background-color: #0D3D68;
+        color: #FFFFFF !important;
+    }
+
+    /* AVISOS */
+    div[data-testid="stAlert"] p {
+        font-weight: 600;
+    }
+
+    /* EXPANSORES */
+    [data-testid="stExpander"] {
+        background-color: #FFFFFF;
+        border: 1px solid #B9CEE3;
+        border-radius: 12px;
+    }
+
+    /* SEPARADORES */
+    hr {
+        border-color: #B9CEE3;
     }
 </style>
-""", unsafe_allow_html=True)
-
 
 # ==========================================
 # ACTUALIZACIÓN AUTOMÁTICA
