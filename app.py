@@ -26,36 +26,34 @@ INTERVALO_ACTUALIZACION = 30_000  # 30 segundos
 # DISEÑO VISUAL
 # ==========================================
 
+
+# ==========================================
+# DISEÑO VISUAL
+# ==========================================
+
+st.markdown("""
 <style>
-    /* FONDO GENERAL */
+    /* Fondo general */
     .stApp {
         background-color: #EAF1F8;
         color: #172B45;
     }
 
-    /* TEXTO GENERAL */
+    /* Texto general */
     .stApp p,
     .stApp li,
     .stApp label,
-    .stApp span,
-    .stApp div {
+    .stMarkdown {
         color: #172B45;
     }
 
-    /* TÍTULOS */
+    /* Títulos */
     h1, h2, h3, h4 {
         color: #123456 !important;
         font-weight: 800 !important;
     }
 
-    /* TEXTO NORMAL */
-    .stMarkdown p,
-    .stCaption,
-    [data-testid="stCaptionContainer"] p {
-        color: #263E59 !important;
-    }
-
-    /* TARJETAS DE MEDICIONES */
+    /* Tarjetas de mediciones */
     div[data-testid="stMetric"] {
         background-color: #FFFFFF;
         padding: 20px;
@@ -64,35 +62,28 @@ INTERVALO_ACTUALIZACION = 30_000  # 30 segundos
         box-shadow: 0 3px 8px rgba(0,0,0,0.08);
     }
 
-    /* NOMBRES DE LAS MEDICIONES */
+    /* Nombres de mediciones */
     div[data-testid="stMetricLabel"] {
         color: #24496D !important;
-        font-weight: 700 !important;
     }
 
-    /* VALORES NUMÉRICOS */
+    /* Valores numéricos */
     div[data-testid="stMetricValue"] {
         color: #102E50 !important;
         font-weight: 800 !important;
     }
 
-    /* FONDO DE LAS GRÁFICAS Y CONTENEDORES */
-    div[data-testid="stVerticalBlockBorderWrapper"] {
-        border-color: #C5D8EB;
-    }
-
-    /* CABECERA */
+    /* Cabecera */
     .cabecera {
         background: linear-gradient(120deg, #102B46, #2878B5);
         padding: 28px;
         border-radius: 16px;
-        color: #FFFFFF !important;
+        color: white;
         margin-bottom: 20px;
     }
 
     .cabecera h1 {
-        color: #FFFFFF !important;
-        font-weight: 800 !important;
+        color: white !important;
     }
 
     .cabecera p {
@@ -100,53 +91,53 @@ INTERVALO_ACTUALIZACION = 30_000  # 30 segundos
         font-size: 17px;
     }
 
-    /* TARJETAS PERSONALIZADAS */
+    /* Tarjetas */
     .tarjeta {
-        background-color: #FFFFFF;
+        background-color: white;
         padding: 18px;
         border-radius: 14px;
         border: 2px solid #C5D8EB;
     }
 
-    /* TABLAS */
+    /* Tablas */
     [data-testid="stDataFrame"] {
-        background-color: #FFFFFF;
+        background-color: white;
         border-radius: 10px;
     }
 
-    /* BOTONES */
+    /* Botones */
     .stButton button,
     .stDownloadButton button {
         background-color: #175B91;
-        color: #FFFFFF !important;
+        color: white !important;
         border-radius: 10px;
-        border: none;
-        font-weight: 700;
+        font-weight: bold;
     }
 
-    .stButton button:hover,
-    .stDownloadButton button:hover {
-        background-color: #0D3D68;
-        color: #FFFFFF !important;
+    /* Avisos */
+    div[data-testid="stAlert"] {
+        border-radius: 12px;
     }
 
-    /* AVISOS */
-    div[data-testid="stAlert"] p {
-        font-weight: 600;
-    }
-
-    /* EXPANSORES */
+    /* Expansores */
     [data-testid="stExpander"] {
-        background-color: #FFFFFF;
+        background-color: white;
         border: 1px solid #B9CEE3;
         border-radius: 12px;
     }
 
-    /* SEPARADORES */
+    /* Separadores */
     hr {
         border-color: #B9CEE3;
     }
+
+    /* Texto secundario */
+    [data-testid="stCaptionContainer"] p {
+        color: #344D68 !important;
+    }
 </style>
+""", unsafe_allow_html=True)
+
 
 # ==========================================
 # ACTUALIZACIÓN AUTOMÁTICA
